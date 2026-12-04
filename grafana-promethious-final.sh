@@ -128,7 +128,7 @@ route:
 receivers:
   - name: pagerduty
     pagerduty_configs:
-      - routing_key: "8db6167a3f0c4508d0b9f0354577e26b"
+      - routing_key: "518de6b1371a4a0cd0e80f3031a43b85"
         severity: "critical"
 EOF
 
